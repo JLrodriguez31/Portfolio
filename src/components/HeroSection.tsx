@@ -39,7 +39,7 @@ export default function HeroSection({ theme }: HeroSectionProps) {
       <div className="shell hero-inner">
         <motion.div className="hero-copy" initial={{ opacity: 0, y: prefersReducedMotion ? 0 : 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}>
           <div className="status-line"><span className="status-dot" /> OPEN TO NEW OPPORTUNITIES <span className="status-location">/ Barcelona, ES</span></div>
-          <h1>Frontend<br /><span>Software</span><br />Engineer<span className="hero-dot">.</span></h1>
+          <h1><span>Software</span><br />Engineer<span className="hero-dot">.</span></h1>
           <p className="hero-intro">Building performant React applications with TypeScript, AI-assisted workflows and modern frontend architecture.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#projects">Explore my work <FiArrowUpRight aria-hidden="true" /></a>
